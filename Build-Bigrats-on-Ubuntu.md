@@ -9,7 +9,7 @@ download Golang binary release form [golang.org](https://golang.org) and install
 **add following lines to ~/.bashrc:**<br>
 export GOPATH=${HOME}/go<br>
 export CGO_ENABLED=1<br>
-* source .bashrc
+* source ~/.bashrc
 ### 1.3 Download bigrats-go source code<br>
 * go get github.com/visualfc/goqt<br>
 * go get golang.org/x/text<br>
@@ -21,7 +21,7 @@ _ln -s $GOPATH/src/github.com/golang/text $GOPATH/src/golang.org/x/text<br>_
 
 ## 2. Build qtdrv.ui library<br>
 ### 2.1 Install Qt5 and tool chain<br>
-* sudo apt-get install qttools5-dev gcc make<br>
+* sudo apt-get install qttools5-dev qt5-default make gcc g++<br>
 ###  2.2 Build and install libqtdrv.ui.so<br>
 * cd $GOPATH/src/github.com/visualfc/goqt/qtdrv<br>
 * qmake "CONFIG+=release"<br>
