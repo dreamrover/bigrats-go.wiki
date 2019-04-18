@@ -7,4 +7,5 @@
 ## 2. Build bigrats-go from source
 ### 1.1 Debian: <br>
 ### 1.2 Ubuntu: <br>
+[https://github.com/dreamrover/bigrats-go/wiki/Build-Bigrats-on-Ubuntu](https://github.com/dreamrover/bigrats-go/wiki/Build-Bigrats-on-Ubuntu)<br>
 ### 1.3 RHEL/CentOS: <br>
