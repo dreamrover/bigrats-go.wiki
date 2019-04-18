@@ -1,6 +1,7 @@
 ## 1. Install bigrats-go
 ### 1.1 Debian: <br>
 ### 1.2 Ubuntu: <br>
+[https://github.com/dreamrover/bigrats-go/wiki/Install-Bigrats-on-Ubuntu](https://github.com/dreamrover/bigrats-go/wiki/Install-Bigrats-on-Ubuntu)
 ### 1.3 RHEL/CentOS: <br>
 <br>
 
