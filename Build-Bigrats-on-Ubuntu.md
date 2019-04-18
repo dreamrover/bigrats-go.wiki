@@ -1,13 +1,15 @@
 ## 1. Install and configure Golang<br>
-### 1.1 Install Golang<br>
-* sudo apt-get install golang git<br>
+### 1.1 Install Golang and Git<br>
+* sudo apt-get install git<br>
+* sudo apt-get install golang<br>
 **or**<br>
-download installer form [golang.org](https://golang.org) and install<br>
+download Golang binary release form [golang.org](https://golang.org) and install<br>
 ### 1.2 Configure $GOPATH and $CGO_ENABLED<br>
 * mkdir ~/go<br>
 **add following lines to ~/.bashrc:**<br>
 export GOPATH=${HOME}/go<br>
 export CGO_ENABLED=1<br>
+* source .bashrc
 ### 1.3 Download bigrats-go source code<br>
 * go get github.com/visualfc/goqt<br>
 * go get golang.org/x/text<br>
