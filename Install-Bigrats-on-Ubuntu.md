@@ -93,5 +93,5 @@ install the extension from [https://addons.mozilla.org/zh-CN/firefox/addon/flvcd
         _**}**_
     }
 }
-<br>
 * reopen Firefox, in _about:preferences_ Applications, it should look like this:<br>
+![](https://github.com/dreamrover/screenshots/blob/master/bigrats-firefox.png)
