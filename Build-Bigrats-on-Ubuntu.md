@@ -1,0 +1,31 @@
+## 1. Install and configure Golang<br>
+### 1.1 Install Golang<br>
+* sudo apt-get install golang git<br>
+**or**<br>
+download installer form [golang.org](https://golang.org) and install<br>
+### 1.2 Configure $GOPATH and $CGO_ENABLED<br>
+* mkdir ~/go<br>
+**add following lines to ~/.bashrc:**<br>
+export GOPATH=${HOME}/go<br>
+export CGO_ENABLED=1<br>
+### 1.3 Download bigrats-go source code<br>
+* go get github.com/visualfc/goqt<br>
+* go get golang.org/x/text<br>
+**if you can't bypass the GFW to access [golang.org](https://golang.org), you can follow the steps below instead:**<br>
+_go get github.com/golang/text<br>_
+_mkdir -p $GOPATH/src/golang.org/x<br>_
+_ln -s $GOPATH/src/github.com/golang/text $GOPATH/src/golang.org/x/text<br>_
+* go get github.com/dreamrover/bigrats-go<br>
+
+## 2. Build qtdrv.ui library<br>
+### 2.1 Install Qt5 and tool chain<br>
+* sudo apt-get install qttools5-dev gcc make<br>
+###  2.2 Build and install libqtdrv.ui.so<br>
+* cd $GOPATH/src/github.com/visualfc/goqt/qtdrv<br>
+* qmake "CONFIG+=release"<br>
+* make<br>
+* sudo make install<br>
+
+## 3. Build bigrats-go<br>
+* cd $GOPATH/src/github.com/dreamrover/bigrats-go<br>
+* go build<br>
