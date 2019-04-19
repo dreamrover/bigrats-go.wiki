@@ -9,10 +9,12 @@
 (you can also install avidemux2.7-qt5 to merge video segments manually)<br>
 
 ## 2. Install bigrats-go binaries<br>
-download bigrats-go binaries(x86_64 only) from [releases](https://github.com/dreamrover/bigrats-go/releases) and extract, e.g. to /opt. Change to the directory and:<br>
+download bigrats-go binaries(x86_64 only) from [releases](https://github.com/dreamrover/bigrats-go/releases), extract to /opt, and:<br>
 ### 2.1 Install qtdrv.ui library<br>
+* cd /opt<br>
 * sudo cp -d lib/* /usr/lib<br>
 ### 2.2 Add execute permission<br>
+* cd /opt/bigrats-go<br>
 * chmod +x bigrats<br>
 
 ## 3. Configure Firefox<br>
