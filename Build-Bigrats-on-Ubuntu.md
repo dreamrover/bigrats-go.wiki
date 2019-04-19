@@ -7,8 +7,8 @@ download Golang binary release form [golang.org](https://golang.org) and install
 ### 1.2 Configure $GOPATH and $CGO_ENABLED<br>
 * mkdir ~/go<br>
 **add following lines to ~/.bashrc:**<br>
-export GOPATH=${HOME}/go<br>
-export CGO_ENABLED=1<br>
+`export GOPATH=${HOME}/go`<br>
+`export CGO_ENABLED=1`<br>
 * source ~/.bashrc
 ### 1.3 Download bigrats-go source code<br>
 * go get github.com/visualfc/goqt<br>
