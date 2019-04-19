@@ -20,7 +20,7 @@ download bigrats-go binaries(x86_64 only) from [releases](https://github.com/dre
 install the extension from [https://addons.mozilla.org/zh-CN/firefox/addon/flvcd-helper](https://addons.mozilla.org/zh-CN/firefox/addon/flvcd-helper)<br>
 ### 3.2 Set bigrats-go as the default program in content type<br>
 * close Firefox, edit ~/.mozilla/firefox/xxxxxxxx.default/handlers.json, and add bigrats into it:<br>
-{
+`{
     "defaultHandlersVersion": {
         "en-CA": 1,
         "en-US": 4
@@ -81,8 +81,8 @@ install the extension from [https://addons.mozilla.org/zh-CN/firefox/addon/flvcd
                     "uriTemplate": "https://30boxes.com/external/widget?refer=ff&url=%s"
                 }
             ]
-        }_**,
-        "bigrats": {**_
+        }`
+        _**,"bigrats": {**_
             _**"action": 2,**_
             _**"handlers": [**_
                 _**{**_
@@ -91,7 +91,7 @@ install the extension from [https://addons.mozilla.org/zh-CN/firefox/addon/flvcd
                 _**}**_
             _**]**_
         _**}**_
-    }
-}
+    `}
+}`
 * reopen Firefox, in _about:preferences_ Applications, it should look like this:<br>
 ![](https://github.com/dreamrover/screenshots/blob/master/bigrats-firefox.png)
