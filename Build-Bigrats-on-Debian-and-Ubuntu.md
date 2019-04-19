@@ -1,3 +1,4 @@
+(The procedures bellow has been tested on Debian buster and Ubuntu 18.04 LTS)
 ## 1. Install and configure Golang<br>
 ### 1.1 Install Golang and Git<br>
 * sudo apt-get install git<br>
