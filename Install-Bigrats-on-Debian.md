@@ -1,4 +1,4 @@
-(The procedures bellow has been tested on Debian buster)<br>
+(The procedures bellow have been tested on Debian buster)<br>
 ## 1. Install runtime environment for bigrats-go
 ### 1.1 Install Qt5 runtime<br>
 * sudo apt-get install libqt5printsupport5 libqt5widget5<br>
