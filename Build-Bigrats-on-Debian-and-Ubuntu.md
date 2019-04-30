@@ -7,7 +7,7 @@
 download Golang binary release form [golang.org](https://golang.org) and install<br>
 ### 1.2 Configure $GOPATH and $CGO_ENABLED<br>
 * mkdir ~/go<br>
-**add following lines to ~/.bashrc:**<br>
+**add following lines into ~/.bashrc:**<br>
 `export GOPATH=${HOME}/go`<br>
 `export CGO_ENABLED=1`<br>
 * source ~/.bashrc
