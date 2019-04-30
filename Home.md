@@ -1,3 +1,4 @@
+[中文Wiki](https://github.com/dreamrover/bigrats-go/wiki/%E4%B8%AD%E6%96%87Wiki)<br>
 ## 1. Install bigrats-go
 ### 1.1 Debian: <br>
 [https://github.com/dreamrover/bigrats-go/wiki/Install-Bigrats-on-Debian](https://github.com/dreamrover/bigrats-go/wiki/Install-Bigrats-on-Debian)
