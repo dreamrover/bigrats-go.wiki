@@ -94,8 +94,9 @@ install the extension from [https://addons.mozilla.org/zh-CN/firefox/addon/flvcd
             _**]**_
         _**}**_
     `}
-}`
+}`<br>
+(**notice:** don't miss the comma before "bigrats")<br>
 * reopen Firefox, in _about:preferences_ Applications, it should look like this:<br>
 ![](https://github.com/dreamrover/screenshots/blob/master/bigrats-firefox.png)<br>
-* now you can use it!<br>
+* Now you can use it as if you were using the Windows version!<br>
 ![](https://github.com/dreamrover/screenshots/blob/master/bigrats-ubuntu-18.04.png)
