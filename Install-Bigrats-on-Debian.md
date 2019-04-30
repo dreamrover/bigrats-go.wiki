@@ -100,4 +100,6 @@ install the extension from [https://addons.mozilla.org/zh-CN/firefox/addon/flvcd
     `}
 }`
 * reopen Firefox, in _about:preferences_ Applications, it should look like this:<br>
-![](https://github.com/dreamrover/screenshots/blob/master/bigrats-firefox.png)
+![](https://github.com/dreamrover/screenshots/blob/master/bigrats-debian-firefox.png)<br>
+* Now you can use it as if you were using the Windows version!<br>
+![](https://github.com/dreamrover/screenshots/blob/master/bigrats-debian-buster.png)
