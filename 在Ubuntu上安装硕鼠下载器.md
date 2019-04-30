@@ -1,4 +1,4 @@
-（以下步骤已在Ubuntu18.04LTS上测试过）<br>
+（以下步骤已在Ubuntu 18.04/19.04上测试过）<br>
 ## 1. 安装bigrats-go的运行时环境
 ### 1.1 安装Qt5运行时环境<br>
 * sudo apt-get install libqt5printsupport5 libqt5widget5<br>
@@ -97,7 +97,7 @@
 }`<br>
 （注意开头的bigrats前面有个逗号，不要漏了）
 * 重新打开火狐浏览器，在 _about:preferences_ 的Applications项中，应该出现如下图所示包含bigrats的一行：<br>
-![](https://github.com/dreamrover/screenshots/blob/master/bigrats-firefox.png)
+![](https://github.com/dreamrover/screenshots/blob/master/bigrats-ubuntu-firefox.png)
 
 * 至此，配置完毕。现在可以像使用Windows版的硕鼠下载器一样使用了，解析视频之后，点击“硕鼠专用链下载”，即可自动启动客户端：<br>
 ![](https://github.com/dreamrover/screenshots/blob/master/bigrats-ubuntu-18.04.png)
