@@ -11,7 +11,7 @@
 `export GOPATH=${HOME}/go`<br>
 `export CGO_ENABLED=1`<br>
 * source ~/.bashrc
-### 1.3 下载bigrats-go源码<br>
+### 1.3 下载bigrats-go及相关源码<br>
 * go get github.com/visualfc/goqt<br>
 * go get golang.org/x/text<br>
 **如果你尚未习得翻墙术，无法访问[golang.org](https://golang.org)，可以采用下述替代方案：**<br>
