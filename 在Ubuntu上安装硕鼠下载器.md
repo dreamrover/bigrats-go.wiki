@@ -100,4 +100,4 @@
 ![](https://github.com/dreamrover/screenshots/blob/master/bigrats-ubuntu-firefox.png)
 
 * 至此，配置完毕。现在可以像使用Windows版的硕鼠下载器一样使用了，解析视频之后，点击“硕鼠专用链下载”，即可自动启动客户端：<br>
-![](https://github.com/dreamrover/screenshots/blob/master/bigrats-ubuntu-18.04.png)
+![](https://github.com/dreamrover/screenshots/blob/master/bigrats-ubuntu-19.04.png)
