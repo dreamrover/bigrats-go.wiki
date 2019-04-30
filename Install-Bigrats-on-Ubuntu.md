@@ -1,4 +1,4 @@
-(The procedures bellow have been tested on Ubuntu 18.04 LTS)<br>
+(The procedures bellow have been tested on Ubuntu 18.04/19.04)<br>
 ## 1. Install runtime environment for bigrats-go
 ### 1.1 Install Qt5 runtime<br>
 * sudo apt-get install libqt5printsupport5 libqt5widget5<br>
@@ -99,4 +99,4 @@ install the extension from [https://addons.mozilla.org/zh-CN/firefox/addon/flvcd
 * reopen Firefox, in _about:preferences_ Applications, it should look like this:<br>
 ![](https://github.com/dreamrover/screenshots/blob/master/bigrats-ubuntu-firefox.png)<br>
 * Now you can use it as if you were using the Windows version!<br>
-![](https://github.com/dreamrover/screenshots/blob/master/bigrats-ubuntu-18.04.png)
+![](https://github.com/dreamrover/screenshots/blob/master/bigrats-ubuntu-19.04.png)
