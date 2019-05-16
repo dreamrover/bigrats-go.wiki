@@ -1,3 +1,5 @@
+* [**English version**](https://github.com/dreamrover/bigrats-go/wiki/Install-Bigrats-on-Debian)<br>
+
 （以下步骤已在Debian10上测试过）<br>
 ## 1. 安装bigrats-go的运行时环境
 ### 1.1 安装Qt5运行时环境<br>
