@@ -1,4 +1,6 @@
-(The procedures bellow have been tested on Debian stretch/buster and Ubuntu 18.04/19.04)
+* [**中文版**](https://github.com/dreamrover/bigrats-go/wiki/%E5%9C%A8Debian%E5%92%8CUbuntu%E4%B8%8A%E4%BB%8E%E6%BA%90%E7%A0%81%E7%BC%96%E8%AF%91%E7%A1%95%E9%BC%A0%E4%B8%8B%E8%BD%BD%E5%99%A8)<br>
+
+(The procedures bellow have been tested on Debian stretch/buster and Ubuntu 18.04/19.04)<br>
 ## 1. Install and configure Golang<br>
 ### 1.1 Install Golang and Git<br>
 * sudo apt-get install git<br>
