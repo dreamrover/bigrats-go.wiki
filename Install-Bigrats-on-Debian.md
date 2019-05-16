@@ -11,7 +11,7 @@ Add following line into /etc/apt/sources.list<br>
 * sudo apt-get update -oAcquire::AllowInsecureRepositories=true
 * sudo apt-get install deb-multimedia-keyring
 * sudo apt-get update
-* sudo apt-get install avidemux-cli
+* sudo apt-get install avidemux-cli<br>
 (you can also install avidemux-qt5 to merge video segments manually)
 
 ## 2. Install bigrats-go binaries
