@@ -1,27 +1,30 @@
-（以下步骤已在Ubuntu 18.04/19.04上测试过）<br>
+* [**English version**](https://github.com/dreamrover/bigrats-go/wiki/Install-Bigrats-on-Ubuntu)
+
+（以下步骤已在Ubuntu 18.04/19.04上测试过）
 ## 1. 安装bigrats-go的运行时环境
-### 1.1 安装Qt5运行时环境<br>
-* sudo apt-get install libqt5printsupport5 libqt5widget5<br>
-### 1.2 安装用于合并视频片段的[avidemux](http://fixounet.free.fr/avidemux/)<br>
-* sudo add-apt-repository ppa:ubuntuhandbook1/avidemux<br>
-* sudo apt-get update<br>
+### 1.1 安装Qt5运行时环境
+* sudo apt-get install libqt5printsupport5 libqt5widget5
+### 1.2 安装用于合并视频片段的[avidemux](http://fixounet.free.fr/avidemux/)
+* sudo add-apt-repository ppa:ubuntuhandbook1/avidemux
+* sudo apt-get update
 * sudo apt-get install avidemux2.7-plugins-common avidemux2.7-plugins-cli avidemux2.7-cli<br>
-（可以同时安装带图形界面的avidemux2.7-qt5用于手动合并或编辑视频）<br>
+（可以同时安装带图形界面的avidemux2.7-qt5用于手动合并或编辑视频）
 
-## 2. 安装bigrats-go可执行文件及运行时库<br>
-从[releases](https://github.com/dreamrover/bigrats-go/releases)下载为Ubuntu编译的二进制包（仅提供64位版），解压至/opt目录，然后：<br>
-### 2.1 安装qtdrv.ui库<br>
-* cd /opt<br>
-* sudo cp -d lib/* /usr/lib<br>
-### 2.2 添加可执行权限<br>
-* cd /opt/bigrats-go<br>
-* chmod +x bigrats<br>
+## 2. 安装bigrats-go可执行文件及运行时库
+从[releases](https://github.com/dreamrover/bigrats-go/releases)下载为Ubuntu编译的二进制包（仅提供64位版），解压至/opt目录，然后：
+### 2.1 安装qtdrv.ui库
+* cd /opt
+* sudo cp -d lib/* /usr/lib
+### 2.2 添加可执行权限
+* cd /opt/bigrats-go
+* chmod +x bigrats
 
-## 3. 配置火狐浏览器<br>
-### 3.1 安装硕鼠下载器插件flvcd-helper<br>
-从[https://addons.mozilla.org/zh-CN/firefox/addon/flvcd-helper](https://addons.mozilla.org/zh-CN/firefox/addon/flvcd-helper)安装插件<br>
-### 3.2 在火狐浏览器的content type中将bigrats-go设置为默认程序<br>
+## 3. 配置火狐浏览器
+### 3.1 安装硕鼠下载器插件flvcd-helper
+从[https://addons.mozilla.org/zh-CN/firefox/addon/flvcd-helper](https://addons.mozilla.org/zh-CN/firefox/addon/flvcd-helper)安装插件
+### 3.2 在火狐浏览器的content type中将bigrats-go设置为默认程序
 * 关闭火狐浏览器，编辑 ~/.mozilla/firefox/xxxxxxxx.default/handlers.json 文件，向其中加入包含bigrats的一项:<br>
+（“xxxxxxxx”在不同主机上不一样）<br>
 `{
     "defaultHandlersVersion": {
         "en-CA": 1,
@@ -95,9 +98,8 @@
         _**}**_
     `}
 }`<br>
-（注意开头的bigrats前面有个逗号，不要漏了）
-* 重新打开火狐浏览器，在 _about:preferences_ 的Applications项中，应该出现如下图所示包含bigrats的一行：<br>
+（**注意**：开头的bigrats前面有个逗号，不要漏了）
+* 重新打开火狐浏览器，在 _about:preferences_ 的Applications项中，应该出现如下图所示包含bigrats的一行：
 ![](https://github.com/dreamrover/screenshots/blob/master/bigrats-ubuntu-firefox.png)
-
-* 至此，配置完毕。现在可以像使用Windows版的硕鼠下载器一样使用了，解析视频之后，点击“硕鼠专用链下载”，即可自动启动客户端：<br>
+* 至此，配置完毕。现在可以像使用Windows版的硕鼠下载器一样使用了，解析视频之后，点击“硕鼠专用链下载”，即可自动启动客户端，就像在Windows上一样：
 ![](https://github.com/dreamrover/screenshots/blob/master/bigrats-ubuntu-19.04.png)
