@@ -7,7 +7,7 @@
 ### 1.2 Install [avidemux](http://fixounet.free.fr/avidemux/) for merging video segments
 * sudo add-apt-repository ppa:ubuntuhandbook1/avidemux
 * sudo apt-get update
-* sudo apt-get install avidemux2.7-plugins-common avidemux2.7-plugins-cli avidemux2.7-cli
+* sudo apt-get install avidemux2.7-plugins-common avidemux2.7-plugins-cli avidemux2.7-cli<br>
 (you can also install avidemux2.7-qt5 to merge video segments manually)
 
 ## 2. Install bigrats-go binaries<br>
