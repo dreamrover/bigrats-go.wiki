@@ -4,9 +4,9 @@
 ## 1. Install and configure Golang
 ### 1.1 Install Git and Golang
 * sudo apt-get install git
-* sudo apt-get install golang
+* sudo apt-get install golang<br>
 **or**<br>
-download Golang binary release form [golang.org](https://golang.org) and install<br>
+download Golang binary release form [golang.org](https://golang.org) and install
 ### 1.2 Configure $GOPATH and $CGO_ENABLED
 * mkdir ~/go
 **add following lines into ~/.bashrc:**<br>
