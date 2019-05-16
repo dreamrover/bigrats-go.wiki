@@ -28,6 +28,7 @@ Download bigrats-go binaries built for Debian(x86_64 only) from [releases](https
 Install the extension from [https://addons.mozilla.org/zh-CN/firefox/addon/flvcd-helper](https://addons.mozilla.org/zh-CN/firefox/addon/flvcd-helper)
 ### 3.2 Set bigrats-go as the default program in content type
 * Close Firefox, edit ~/.mozilla/firefox/xxxxxxxx.default/handlers.json, and add bigrats into it:<br>
+("xxxxxxxx" may be different on different hosts)<br>
 `{
     "defaultHandlersVersion": {
         "en-CA": 1,
@@ -100,7 +101,8 @@ Install the extension from [https://addons.mozilla.org/zh-CN/firefox/addon/flvcd
             _**]**_
         _**}**_
     `}
-}`
+}`<br>
+(**Notice:** don't miss the comma before "bigrats")
 * Reopen Firefox, in _about:preferences_ Applications, it should look like this:
 ![](https://github.com/dreamrover/screenshots/blob/master/bigrats-debian-firefox.png)
 * Now you can use it as if you were using the Windows version!
