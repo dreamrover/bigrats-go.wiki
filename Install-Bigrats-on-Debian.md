@@ -1,3 +1,5 @@
+* [**中文版**](https://github.com/dreamrover/bigrats-go/wiki/%E5%9C%A8Debian%E4%B8%8A%E5%AE%89%E8%A3%85%E7%A1%95%E9%BC%A0%E4%B8%8B%E8%BD%BD%E5%99%A8)<br>
+
 (The procedures bellow have been tested on Debian buster)<br>
 ## 1. Install runtime environment for bigrats-go
 ### 1.1 Install Qt5 runtime<br>
