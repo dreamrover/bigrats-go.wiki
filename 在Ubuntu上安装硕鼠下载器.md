@@ -3,7 +3,7 @@
 （以下步骤已在Ubuntu 18.04/19.04上测试过）
 ## 1. 安装bigrats-go的运行时环境
 ### 1.1 安装Qt5运行时环境
-* sudo apt-get install libqt5printsupport5 libqt5widget5
+* sudo apt-get install libqt5printsupport5 libqt5widgets5
 ### 1.2 安装用于合并视频片段的[avidemux](http://fixounet.free.fr/avidemux/)
 * sudo add-apt-repository ppa:ubuntuhandbook1/avidemux
 * sudo apt-get update
