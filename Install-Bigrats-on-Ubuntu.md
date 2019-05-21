@@ -3,7 +3,7 @@
 (The procedures bellow have been tested on Ubuntu 18.04/19.04.)
 ## 1. Install runtime environment for bigrats-go
 ### 1.1 Install Qt5 runtime
-* sudo apt-get install libqt5printsupport5 libqt5widget5
+* sudo apt-get install libqt5printsupport5 libqt5widgets5
 ### 1.2 Install [avidemux](http://fixounet.free.fr/avidemux/) for merging video segments
 * sudo add-apt-repository ppa:ubuntuhandbook1/avidemux
 * sudo apt-get update
