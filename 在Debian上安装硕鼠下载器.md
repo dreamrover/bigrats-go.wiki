@@ -3,7 +3,7 @@
 （以下步骤已在Debian 10上测试过）
 ## 1. 安装bigrats-go的运行时环境
 ### 1.1 安装Qt5运行时环境
-* sudo apt-get install libqt5printsupport5 libqt5widget5
+* sudo apt-get install libqt5printsupport5 libqt5widgets5
 ### 1.2 安装用于合并视频片段的[avidemux](http://fixounet.free.fr/avidemux/)
 在文件/etc/apt/sources.list中添加下面这行：<br>
 `deb http://ftp.kaist.ac.kr/debian-multimedia/ buster main`<br>
