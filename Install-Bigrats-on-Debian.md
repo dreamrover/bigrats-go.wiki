@@ -7,7 +7,7 @@
 ### 1.2 Install [avidemux](http://fixounet.free.fr/avidemux/) for merging video segments
 Add following line into /etc/apt/sources.list<br>
 `deb http://ftp.kaist.ac.kr/debian-multimedia/ buster main`<br>
-(replace _buster_ with your Debian release)
+(replace _buster_ with your Debian codename, you can get it by `lsb_release -cs`)
 * sudo apt-get update -oAcquire::AllowInsecureRepositories=true
 * sudo apt-get install deb-multimedia-keyring
 * sudo apt-get update
