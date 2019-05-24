@@ -2,7 +2,7 @@
 Package: bigrats-go
 Version: 0.2.0
 Architecture: amd64
-Maintainer: dreamrover < aenuyh@gmail.com >
+Maintainer: dreamrover
 Pre-depends: jq
 Depends: libqt5core5a, libqt5gui5, libqt5widgets5, libqt5printsupport5, avidemux2.7-plugins-common, avidemux2.7-plugins-cli, avidemux2.7-cli
 Recommends: avidemux2.7-qt5
