@@ -8,7 +8,7 @@
 * sudo add-apt-repository ppa:ubuntuhandbook1/avidemux
 * sudo apt-get update
 * sudo apt-get install avidemux2.7-plugins-common avidemux2.7-plugins-cli avidemux2.7-cli<br>
-(you can also install avidemux2.7-qt5 to merge video segments manually)
+(you can also install avidemux2.7-qt to merge video segments manually)
 
 ## 2. Install bigrats-go binaries<br>
 Download bigrats-go binaries(x86_64 only) from [releases](https://github.com/dreamrover/bigrats-go/releases), extract to /opt, and:
