@@ -12,7 +12,7 @@ Add following line into /etc/apt/sources.list<br>
 * sudo apt-get install deb-multimedia-keyring
 * sudo apt-get update
 * sudo apt-get install avidemux-cli<br>
-(you can also install avidemux-qt5 to merge video segments manually)
+(you can also install avidemux-qt to merge video segments manually)
 
 ## 2. Install bigrats-go binaries
 Download bigrats-go binaries built for Debian(x86_64 only) from [releases](https://github.com/dreamrover/bigrats-go/releases), extract to /opt, and:
