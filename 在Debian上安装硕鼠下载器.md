@@ -12,7 +12,7 @@
 * sudo apt-get install deb-multimedia-keyring
 * sudo apt-get update
 * sudo apt-get install avidemux-cli<br>
-（可以同时安装带图形界面的avidemux-qt5用于手动合并或编辑视频）
+（可以同时安装带图形界面的avidemux-qt用于手动合并或编辑视频）
 
 ## 2. 安装bigrats-go可执行文件及运行时库
 从[releases](https://github.com/dreamrover/bigrats-go/releases)下载为Debian编译的二进制包（仅提供64位版），解压至/opt目录，然后：
