@@ -7,7 +7,7 @@
 ### 1.2 安装用于合并视频片段的[avidemux](http://fixounet.free.fr/avidemux/)
 在文件/etc/apt/sources.list中添加下面这行：<br>
 `deb http://ftp.kaist.ac.kr/debian-multimedia/ buster main`<br>
-（注意将 _buster_ 替换成你所安装的Debian版本的开发代号）
+（注意将 _buster_ 替换成你所安装的Debian版本的开发代号，可通过命令`lsb_release -cs`获得）
 * sudo apt-get update -oAcquire::AllowInsecureRepositories=true
 * sudo apt-get install deb-multimedia-keyring
 * sudo apt-get update
