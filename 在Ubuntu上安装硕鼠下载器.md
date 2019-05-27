@@ -8,7 +8,7 @@
 * sudo add-apt-repository ppa:ubuntuhandbook1/avidemux
 * sudo apt-get update
 * sudo apt-get install avidemux2.7-plugins-common avidemux2.7-plugins-cli avidemux2.7-cli<br>
-（可以同时安装带图形界面的avidemux2.7-qt5用于手动合并或编辑视频）
+（可以同时安装带图形界面的avidemux2.7-qt用于手动合并或编辑视频）
 
 ## 2. 安装bigrats-go可执行文件及运行时库
 从[releases](https://github.com/dreamrover/bigrats-go/releases)下载为Ubuntu编译的二进制包（仅提供64位版），解压至/opt目录，然后：
